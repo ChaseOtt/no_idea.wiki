@@ -3,10 +3,12 @@
 ## College Board Notes, 5.1 - 5.6
 ### 5.1
 Beneficial and Harmful effects of **computer innovation**
+
 _Pros_
 * Innovation in technology leads to other branches of tech utilizing such technology. Iphones and Wiis used accelerometers from the automobile industry to enhance their product. 
 * Computer innovation is used to enhance human lives, including health and safety. New quadcopter technology allows first responders to search for stranded people a lot easier.
 * Video game technologies like VR can get people up and moving while playing video games.
+
 _Cons_
 * Players of active video games can get injured easily. Excessive use of video games can hurt eyes
 * Quadcopters often fly in unregulated zones, which is illegal and dangerous. It can also be a breach of privacy.
