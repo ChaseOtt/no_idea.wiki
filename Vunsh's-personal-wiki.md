@@ -13,6 +13,29 @@ _Cons_
 * Players of active video games can get injured easily. Excessive use of video games can hurt eyes
 * Quadcopters often fly in unregulated zones, which is illegal and dangerous. It can also be a breach of privacy.
 
+## College Board Notes, 5.5 - 5.6
+### 5.5
+Legal and ethical concerns
+
+* In a modern coding world, students and engineers alike use open source code on the internet to build their own projects. Most code is licensed, which means proper legal proceedings need to occur depending on the use of that code.
+* There are software and companies like Qualcomm that make and sell licensing rights to make the process of using open source code easy. These companies make money off of this unique business model.
+* Every time open source code is used and published income for the companies that own such code changes depending on the license.
+* It is also important to have ethical concerns in mind. When taking someone else's code it is important to understand where it comes from and how the author intended for it to be used.
+* If code is used unethically, legal issues can also become relevant, thus tying the licensing and patents to ethical concerns.
+* To combat code being taken that belongs to you, it is important to license your repository on GitHub.
+
+For my project, I have chosen The Unlicense. This license has no conditions and is free for commercial use, modification, private use, etc. I chose this option because this is an educational project in which I plan to make no money out of. As a public repository, the code is public for anyone to use and make programs off of if they choose to. 
+
+### 5.6
+Safe Computing
+
+* Safe computing is an extremely important practice that evolves in form as technology develops
+* In a modern day technological world, safe computing is very easy with software and Multi-Factor authentication
+* When making a website that accesses personal information, it is crucial to keep in mind privacy concerns for the user. You must differentiate the data you choose to display on the site to ensure the user's privacy.
+* An example of a modern day software for safe computing is biometrics in phones. Many phones are switching to touch and face ID for unlocking and accessing secure information.
+* Physical technologies like locks are starting to have biometrics as well.
+
+
 # Create Task
 ## Plan
 StudyBot - Learning brought to Discord.
