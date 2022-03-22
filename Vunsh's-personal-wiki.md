@@ -34,7 +34,10 @@ Safe Computing
 * When making a website that accesses personal information, it is crucial to keep in mind privacy concerns for the user. You must differentiate the data you choose to display on the site to ensure the user's privacy.
 * An example of a modern day software for safe computing is biometrics in phones. Many phones are switching to touch and face ID for unlocking and accessing secure information.
 * Physical technologies like locks are starting to have biometrics as well.
-
+* Most financial systems such as crypto block chains require multi authentication to access personal information. Even social medias are giving the option to enable multi authentication if wanted.
+* As a developer, it is important to offer these security options to users. User security is more than just protecting data, its a level of trust the company strengthens with its user.
+* The more faith a user has in an application, the more likely they are to use such application.
+* An example of encryption being used in PBL projects are unique API keys required to access data. This can also be applied to encryption keys needed to access database values.
 
 # Create Task
 ## Plan
